@@ -4,6 +4,13 @@ Format `major.minor.iterative`, with an optional pre-release suffix such as `-be
 only on request; the iterative number increments with every change. Once the suffix is dropped, it comes back only for
 a major rewrite of what the app does or how it works.
 
+## 1.7.4-beta
+
+### Changed
+
+- The six export QA workbooks in `qa/` now test release 1.8.0: they link its source zip and say the footer must show
+  v1.8.0. Their tests are unchanged (#49, #50, #51, #52, #132, #133).
+
 ## 1.7.3-beta
 
 ### Changed
