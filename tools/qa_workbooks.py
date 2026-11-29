@@ -22,7 +22,7 @@ Python). Standard library only.
 import argparse, io, pathlib, re, sys, zipfile
 from xml.sax.saxutils import escape
 
-VERSION = "1.7.0-beta"   # the release under test: the tag whose source zip testers download
+VERSION = "1.8.0"   # the release under test: the tag whose source zip testers download
 REPO = "https://github.com/cyvaquero/snugcut"
 
 APPS = [
