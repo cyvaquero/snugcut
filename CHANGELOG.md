@@ -4,6 +4,13 @@ Format `major.minor.iterative`, with an optional pre-release suffix such as `-be
 only on request; the iterative number increments with every change. Once the suffix is dropped, it comes back only for
 a major rewrite of what the app does or how it works.
 
+## 1.7.3-beta
+
+### Changed
+
+- The label workflow `.github/workflows/triage-labels.yml` now starts with the SPDX identifier and copyright notice, like
+  every other source file. No change to the app or its exports (#539).
+
 ## 1.7.2-beta
 
 ### Added
