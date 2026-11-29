@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Guy Heckman. Licensed under the GNU Affero General Public License v3.0 or later (see LICENSE).
 # Issues opened by someone without write access get "user-submitted" and "unreviewed" until the maintainer has
 # reviewed them and given direction (then remove "unreviewed"). Issues from the owner or collaborators, including
 # ones filed with the owner's gh login, are left alone. Runs from the default branch (main).
