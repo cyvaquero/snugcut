@@ -4,36 +4,24 @@ Format `major.minor.iterative`, with an optional pre-release suffix such as `-be
 only on request; the iterative number increments with every change. Once the suffix is dropped, it comes back only for
 a major rewrite of what the app does or how it works.
 
-## 1.7.4-beta
+## 1.8.0
+
+Release of 1.7.1-beta through 1.7.4-beta, and the first release without the `-beta` suffix. The app and its exports are
+the same as in 1.7.0-beta.
+
+### Added
+
+- The README opens with a screenshot of the app with its sample parts nested (a light and a dark version, chosen by
+  your theme) and shows close-ups next to the text that describes each control: the Nesting mode toggle, Search
+  Options, Plate & cutting, the parts list with the orientation and holes buttons in each state, and the results with
+  the Download buttons. Two small thumbnails of the app, `images/thumb-app-light.webp` and `images/thumb-app-dark.webp`
+  (320 × 240, about 14 KB each), are cut from the whole-page screenshots for pages that list SnugCut with a preview. The
+  images are WebP files in `images/` and are not part of `snugcut.html` (#531, #535).
 
 ### Changed
 
 - The six export QA workbooks in `qa/` now test release 1.8.0: they link its source zip and say the footer must show
   v1.8.0. Their tests are unchanged (#49, #50, #51, #52, #132, #133).
-
-## 1.7.3-beta
-
-### Changed
-
-- The label workflow `.github/workflows/triage-labels.yml` now starts with the SPDX identifier and copyright notice, like
-  every other source file. No change to the app or its exports (#539).
-
-## 1.7.2-beta
-
-### Added
-
-- Small thumbnails of the app, `images/thumb-app-light.webp` and `images/thumb-app-dark.webp` (320 × 240, about 14 KB
-  each), cut from the top of the README's whole-page screenshots, for pages that list SnugCut with a preview. The
-  README's Files table lists them; its pictures still show the full-size screenshots (#535).
-
-## 1.7.1-beta
-
-### Changed
-
-- The README now opens with a screenshot of the app with its sample parts nested (a light and a dark version, chosen by
-  your theme), and shows close-ups next to the text that describes each control: the Nesting mode toggle, Search
-  Options, Plate & cutting, the parts list with the orientation and holes buttons in each state, and the results with
-  the Download buttons. The images are WebP files in `images/` and are not part of `snugcut.html` (#531).
 
 ## 1.7.0-beta
 
